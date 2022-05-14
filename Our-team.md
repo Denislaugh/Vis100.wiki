@@ -1,6 +1,6 @@
 ## Team	<a name = "team"></a>
 1. **Lubomir Georgiev** - **Scrum trainer**	
-   > ***GitHub profile***: [***LRGeorgiev***](https://github.com/DGBratoevski20)	
+   > ***GitHub profile***: [***LRGeorgiev***](https://github.com/LRGeorgiev)	
 
 2. **Ivailo Stoqnov** - **Backend Developer** 
    > ***GitHub profile***: [***IPStoyanov20***](https://github.com/IPStoyanov20)	
