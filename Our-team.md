@@ -1,4 +1,4 @@
-## Team	<a name = "team"></a>
+
 1. **Lubomir Georgiev** - **Scrum trainer**	
    > ***GitHub profile***: [***LRGeorgiev***](https://github.com/LRGeorgiev)	
 
