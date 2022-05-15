@@ -10,5 +10,6 @@
 
 ## **Denislav Bratoevski** - **QA engineer** 
    > ***GitHub profile***: [***DGBratoevski20***](https://github.com/DGBratoevski20)
-   
+##  **Veselin Stoyanov** - **Mentor** 
+   > ***GitHub profile***: [***VNStoyanov19***](https://github.com/VNStoyanov19)
  
